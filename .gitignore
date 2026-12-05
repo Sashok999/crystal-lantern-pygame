@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+save.json
+save.json.tmp
+*_save.json
+*_save.json.tmp
